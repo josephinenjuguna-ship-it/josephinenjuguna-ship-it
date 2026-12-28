@@ -76,7 +76,7 @@ A personal developer portfolio showcasing my technical skills, projects, and pro
 
 I'm always open to connecting with fellow developers, learning from others, and exploring opportunities to grow in technology.
 
-📧 **Email:** (mailto:jnjuguna2150@gmail.com)
+📧 **Email:** (jnjuguna2150@gmail.com)
 
 🌐 **Portfolio:** [Visit my website](https://josephine-njuguna-portfolio.vercel.app/)
 
