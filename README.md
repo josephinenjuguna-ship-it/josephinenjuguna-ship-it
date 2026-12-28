@@ -81,11 +81,3 @@ I'm always open to connecting with fellow developers, learning from others, and 
 🌐 **Portfolio:** [Visit my website](https://josephine-njuguna-portfolio.vercel.app/)
 
 💻 **GitHub:** [Explore my repositories](https://github.com/josephinenjuguna-ship-it)
-
----
-
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=josephinenjuguna-ship-it&show_icons=true&theme=dark&hide_border=true&title_color=C084A5&icon_color=C084A5)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=josephinenjuguna-ship-it&layout=compact&theme=dark&hide_border=true&title_color=C084A5)
